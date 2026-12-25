@@ -7,6 +7,4 @@ interface Ipayment
 {
     public void Pay(decimal amount);
     public void Refund(decimal amount);
-}
-qwertyuiop[]qwertyuiop[]
-sdfghjkhgfdswerqwertyuiouytrewqertyui
+} qwertyuiopdfghkl;
